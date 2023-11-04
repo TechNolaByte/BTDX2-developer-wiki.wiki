@@ -62,8 +62,8 @@ The frame used when tower is stunned.<br>
 - **underlayIndex** (index, defaults to NULL)<br>
 The frame drawn underneath the tower at all times.<br>
 Used for tails, capes, smoke clouds, etc.<br>
-NOTE, this is currently only one frame but should be upgraded to an animation since I think capes are supposed to animate?<br>
-NOTE, this needs to have slow rotation added, for tails and stuff. See Kegg's example gif.<br>
+🚧, this is currently only one frame but should be upgraded to an animation since I think capes are supposed to animate?<br>
+🚧, this needs to have slow rotation added, for tails and stuff. See Kegg's example gif.<br>
 
 Rare features:<br>
 - **idleInReload** (binary, default true)<br>
