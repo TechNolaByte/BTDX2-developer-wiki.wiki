@@ -112,7 +112,7 @@ A list of regular attacks each tower uses. These will sync with the animation pr
 		Tells the game which GML function to use when attacking. See `TowerAttacks.gml` for a list of valid ones.
 
 - **A** <br>
-		These are the arguments that are passed to the function listed in `F`
+		These are the arguments that are passed to the function listed in `F`. See `TowerAttacks.gml` for the default A of each F.
 
 - **P** <br>
 		Tells the game what projectile to spawn. This could be a projectile ID as a string, like "Dart0P0", but is usually a projectile definition.
