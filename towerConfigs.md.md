@@ -1,14 +1,34 @@
 # towerConfigs.json
+Contains all the data which defines specific towers.
 
-## _Bases
-These properties specify basic behavior of each tower
+## A tower has three parts
+1. **Base**<br>
+Each type of tower has a single Base.<br>
+This specifies a collection of states as a tower, and it lists the hitbox size, what tiles it can be placed on, etc.
+2. **Skin**<br>
+One for each state of each tower.<br>
+Defines how it looks and animates.
+3. **Brain**<br>
+One for each state of each tower.<br>
+Defines stats and how it acts.
+
+## Outline of towerConfigs.json
+\_BaseOrder: array of tower types in the order they should be registered.<br>
+\_AltOrder: array of alt tower types, the order must match \_BaseOrder.<br>
+\_Hidden: array of hidden tower types. They are defined in gml, but if you remove them from this list then they will not be registered.<br>
+\_Bases: struct of tower bases. For each *tower type*, IE "Dart"<br>
+\_Skins: struct of tower skins. For each *tower state*, IE "Dart0", "Dart1"<br>
+\_Brains: struct of tower brains. For each *tower state*.<br>
+
+## Bases
+These properties specify basic behavior of each *tower type*.
 
 - **validTiles** <br>
 	This property sets the tiles in which the tower can be placed.
 	Must be specified as an array where: <br>
 	1 - Land <br>
 	2 - Water <br>
-
+	There are other tiles, but not necessary for tower placing.<br>
 - **width/height** <br>
 	This property affects how many tiles the tower occupies. Most towers are 2x2, but some larger ones may be 3x3.
 
