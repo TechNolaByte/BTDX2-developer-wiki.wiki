@@ -3,13 +3,13 @@ Contains all the data which defines specific towers.
 
 ## A tower has three parts
 1. **Base**<br>
-Each type of tower has a single Base.<br>
+One for each *Tower Type*.<br>
 This specifies a collection of states as a tower, and it lists the hitbox size, what tiles it can be placed on, etc.
 2. **Skin**<br>
-One for each state of each tower.<br>
+One for each *Tower State*.<br>
 Defines how it looks and animates.
 3. **Brain**<br>
-One for each state of each tower.<br>
+One for each *Tower State*.<br>
 Defines stats and how it acts.
 
 ## Outline of towerConfigs.json
