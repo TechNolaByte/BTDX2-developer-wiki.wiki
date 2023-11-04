@@ -1,5 +1,6 @@
 # towerConfigs.json
-Contains all the data which defines specific towers.
+Contains all the data which defines specific towers.<br>
+The Profiler will scan this data and complain about any invalid data it finds. (If that invalid data is important. Sometimes it won't complain about minor things.)
 
 ## A tower has three parts
 1. **Base**<br>
@@ -84,49 +85,37 @@ For technical details, or to see a few more advanced fields, see the definition 
 These properties affect how different towers "think" and interact with the game. <br>
 *These are the most important when it comes to towers, as they define nearly everything each tower does*
 
-This should be written as a list of every possible tower/upgrade. Usually they'll be denoted with a number which signifies which upgrade of which path: <br>
-Tower0 - no upgrades <br>
-Tower1 - first base upgrade <br>
-Tower2 - second base upgrade <br>
-Tower3 - L3 <br>
-Tower4 - L4 <br>
-Tower5 - L5 <br>
-Tower6 - M3 <br>
-Tower7 - M4 <br>
-Tower8 - M5 <br>
-Tower9 - R3 <br>
-Tower10 - R4 <br>
-Tower11 - R5 <br>
+This should be written as a list of every possible tower/upgrade. See [[Tower States|Tower-Type-vs-Tower-State#finding-these-values]].
 
-- **name** <br>
-	Self explanatory, this is the name of the tower (Dart, Tack, Boomerang)
+- **name** (string<br>
+	Self explanatory, this is the name of the tower ("Dart", "Tack", "Boomerang", etc.)
 
 - **description** <br>
-	This is the description text shown when hovering over the tower card in the Shop
+	The description text shown when hovering over the tower card in the Shop
 
 - **cost** <br>
 	The cost for the tower/upgrade
 
 - **range** <br>
-	The range of a tower in pixels (1 tile = [???] pixels)
+	The range of a tower in pixels (1 tile = 16x16 pixels)
 
 - **detectCamo** <br>
 	A boolean value that determines if the tower has inherent camo detection
 
 ## Prime Attacks
-A list of regular attacks each tower uses
+A list of regular attacks each tower uses. These will sync with the animation provided by the tower's Skin.
 
 - **rate** <br>
-	How many times the attack is performed per frame (usually calculated with `1 / frames`)
+	How many times the attack is performed per frame (usually calculated with `1 / frameCooldown`)
 	
 - **F** <br>
-		Tells the game which GML function to use when attacking
+		Tells the game which GML function to use when attacking. See `TowerAttacks.gml` for a list of valid ones.
 
 - **A** <br>
 		These are the arguments that are passed to the function listed in `F`
 
 - **P** <br>
-		Tells the game what projectile to spawn
+		Tells the game what projectile to spawn. This could be a projectile ID as a string, like "Dart0P0", but is usually a projectile definition.
 
 ### Projectiles
 Properties that define a projectile
