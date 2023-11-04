@@ -34,29 +34,51 @@ These properties specify basic behavior of each *tower type*.
 
 
 ## _Skins
-These properties specify [???]
+These properties specify how the tower looks and animates.
+- **sprite**<br>
+Lists the name of a sprite asset to use. This is optional and defaults to `"spr_T"+Skin_key`<br>
+So "Dart8" defaults to sprite "spr_TDart8".
 
-- **idleStart**
-	[???]
-- **idleEnd**
-	[???]
-- **idleRate**
-	[???]
-- **idleStartChance**
-	[???]
-- **idleInReload**
-	[???]
-- **attackStart**
-	[???]
-- **attackTriggers**
-	[???]
-- **attackEnd**
-	[???]
-- **attackOnAnimation**
-	[???]
-- **underlayIndex**
-	[???]
+The bulk of a skin is indexing the frames of the sprite, mapping which frame goes with which feature.<br>
+Basic Indices:<br>
+- **attackStart** (index, default 0)<br>
+The first frame of the attack animation.<br>
+- **attackTriggers** (index or array of indices, defaults to *attackStart*)<br>
+This connects to the tower Brain for timing purposes. The frame or frames to the attack animation to trigger the attack on/spawn the projectile on.<br>
+- **attackEnd** (index, defaults to *attackStart*)<br>
+The last frame of the attack animation.<br>
+- **idleStart** (index, default 0)<br>
+The first frame of the idle animation. This is also considered the true idle frame.<br>
+- **idleEnd** (index, defaults to *idleStart*)<br>
+The last frame of the idle animation.<br>
+- **idleStartChance** (real, default (1/600))<br>
+The chance per-tick that the idle animation will start.<br>
+The default value is calibrated for blinking animations.<br>
+If the idle animation is supposed to play constantly, *idleStartChance* should be set to 1.<br>
 
+Uncommon features:
+- **stunFrame** (index, defaults to *idleStart*)<br>
+The frame used when tower is stunned.<br>
+- **underlayIndex** (index, defaults to NULL)<br>
+The frame drawn underneath the tower at all times.<br>
+Used for tails, capes, smoke clouds, etc.<br>
+NOTE, this is currently only one frame but should be upgraded to an animation since I think capes are supposed to animate?<br>
+NOTE, this needs to have slow rotation added, for tails and stuff. See Kegg's example gif.<br>
+
+Rare features:<br>
+- **idleInReload** (binary, default true)<br>
+If true, then *idleStart* is included between *attackEnd* and an immediately following *attackStart*.<br>
+Used by default, but occasionally some tower with a rapid reload speed will need to ommit that frame.<br>
+- **attackOnAnimation** (binary, default false)<br>
+Used when there are multiple *attackTriggers* to command an attack on each trigger?<br>
+Not gonna lie, I forgot why this exists.<br>
+- **idleRate** and **attackRate** (real, defaults to (10/60) or 0.1666)<br>
+Animation speed in frames-per-tick, only used as an override for weird animations.<br>
+- **loopIdle** (binary, default true)<br>
+Rarely used. Set to false to prevent *idleEnd* from scheduling a new *idleStart*.<br>
+Useful if the idle animation is actually just a "reload and hold" animation.<br>
+
+For technical details, or to see a few more advanced fields, see the definition in `Templates.TowerSkin` of `PROFILE_TEMPLATES.gml`
 
 ## _Brains
 These properties affect how different towers "think" and interact with the game. <br>
