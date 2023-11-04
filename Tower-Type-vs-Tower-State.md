@@ -6,7 +6,7 @@ IE, "Dart", "Tack", "Sniper", etc.
 IE, "Dart4", "Dart11", "Dart11SMFC"
 
 # Finding these values
-**Tower Type** is self explanatory. Find them listed in <br>
+**Tower Type** is self explanatory.<br>
 **Tower State** usually ranges from 0-11, representing the upgrade tiers.<br>
 The shop considers these states when laying out paths and upgrades.<br>
             0 - no upgrade<br>
