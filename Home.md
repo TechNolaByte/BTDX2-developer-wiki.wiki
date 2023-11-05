@@ -6,7 +6,7 @@ profile [???]
 
 [profile/enemyConfigs.json](../wiki/towerConfigs.md)
 
-profile/mapConfigs.json [???]
+[profile/mapConfigs.json](../wiki/mapConfigs.md)
 
 profile/gamemodes/*.json [???]
 
