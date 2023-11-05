@@ -122,7 +122,6 @@ Properties that define a projectile
 
 - **objectID** <br>
 	Specifies which GML object to use for the projectile: <br>
-	[Here should be a list of possible objects and a very brief description]
 
 - **sprite** <br>
 	What sprite to use for the projectile
