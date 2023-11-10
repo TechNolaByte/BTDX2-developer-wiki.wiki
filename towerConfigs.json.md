@@ -87,20 +87,25 @@ These properties affect how different towers "think" and interact with the game.
 
 This should be written as a list of every possible tower/upgrade. See [[Tower States|Tower-Type-vs-Tower-State#finding-these-values]].
 
-- **name** (string<br>
+- **name** (string) <br>
 	Self explanatory, this is the name of the tower ("Dart", "Tack", "Boomerang", etc.)
 
-- **description** <br>
+- **description** (string) <br>
 	The description text shown when hovering over the tower card in the Shop
 
-- **cost** <br>
+- **cost** (real) <br>
 	The cost for the tower/upgrade
 
-- **range** <br>
+- **range** (real) <br>
 	The range of a tower in pixels (1 tile = 16x16 pixels)
 
-- **detectCamo** <br>
+- **detectCamo** (bool) <br>
 	A boolean value that determines if the tower has inherent camo detection
+
+- **objectID** (string, defaults to "obj_TDefault")<br>
+	Specifies which GML object to use for the tower.
+	Most towers have generic enough functionality, so they all use *obj_TDefault* just with different stats from the JSON.
+	Some towers have special mechanics so they get their own code, IE *obj_TEliteDefender*.
 
 ## Prime Attacks
 A list of regular attacks each tower uses. These will sync with the animation provided by the tower's Skin.
