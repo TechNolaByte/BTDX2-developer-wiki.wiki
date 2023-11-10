@@ -4,7 +4,7 @@ profile [???]
 
 [profile/towerConfigs.json](../wiki/towerConfigs.md)
 
-[profile/enemyConfigs.json](../wiki/towerConfigs.md)
+[profile/enemyConfigs.json](../wiki/enemyConfigs.md)
 
 [profile/mapConfigs.json](../wiki/mapConfigs.md)
 
