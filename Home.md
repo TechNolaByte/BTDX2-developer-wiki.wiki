@@ -2,11 +2,11 @@
 
 profile [???]
 
-[profile/towerConfigs.json](../wiki/towerConfigs.md)
+[profile/towerConfigs.json](../wiki/towerConfigs.json)
 
-[profile/enemyConfigs.json](../wiki/enemyConfigs.md)
+[profile/enemyConfigs.json](../wiki/enemyConfigs.json)
 
-[profile/mapConfigs.json](../wiki/mapConfigs.md)
+[profile/mapConfigs.json](../wiki/mapConfigs.json)
 
 profile/gamemodes/*.json [???]
 
