@@ -1,6 +1,6 @@
 # Bloons Tower Defense X2 Code Documentation
 
-profile [???]
+[profile overview](../wiki/profile)
 
 [profile/towerConfigs.json](../wiki/towerConfigs.json)
 
