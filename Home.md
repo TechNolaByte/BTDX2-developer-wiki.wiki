@@ -11,3 +11,5 @@ profile [???]
 profile/gamemodes/*.json [???]
 
 profile/profileConfig.json [???]
+
+notes about json++ [???]
